@@ -3,6 +3,8 @@
 Question-answering over TCS, Infosys, Wipro and HCLTech earnings-call transcripts using
 retrieval-augmented generation (RAG).
 
+![Demo](images/demo.png)
+
 **Stack:** Python (object-oriented), Gemini API (embeddings + generation), ChromaDB (vector database), Streamlit.
 
 ## How it works
